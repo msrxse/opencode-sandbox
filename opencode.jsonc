@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Project-local OpenCode config (V2). This adds NVIDIA (OpenAI-compatible) as a custom provider.
+  "providers": {
+    "nvidia": {
+      "name": "NVIDIA",
+      "env": ["NVIDIA_API_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        // NVIDIA NIM (OpenAI-compatible) endpoint (common default). Adjust if your NVIDIA endpoint differs.
+        "baseURL": "https://integrate.api.nvidia.com/v1"
+      },
+      "models": {
+        "nemotron-3.5-super-vl-120b-a12b": {
+          "name": "Nemotron 3.5 Super (VL, 120B-A12B)"
+        }
+      }
+    }
+  }
+  // Optional: set as default model for this project (uncomment and adjust if desired)
+  // "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+}
