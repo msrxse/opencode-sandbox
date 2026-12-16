@@ -1,4 +1,4 @@
-# new_project
+# Opencode Sandbox
 
 ## Overview
 This repository is currently a minimal starter setup.

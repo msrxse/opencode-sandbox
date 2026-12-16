@@ -46,30 +46,31 @@
   },
   "editor.insertSpaces": true,
 
-  
+
   /* Files */
   "files.trimFinalNewlines": true,
   "files.trimTrailingWhitespace": true,
   "files.hotExit": "off",
-  
+
   /* Explorer */
   "explorer.compactFolders": false,
   "explorer.sortOrder": "type",
   "explorer.openEditors.visible": 1,
   "workbench.editor.enablePreview": false,
   "workbench.editor.highlightModifiedTabs": true,
-  
+
   /* Git */
   "git.autofetch": false,
   "git.confirmSync": false,
   "git.enableSmartCommit": true,
-  
+
   /* Terminal */
+  "terminal.integrated.tabs.enabled": false,
   "terminal.integrated.scrollback": 100000,
   "terminal.integrated.persistentSessionReviveProcess": "never",
   "terminal.integrated.showExitAlert": false,
   "terminal.integrated.defaultProfile.osx": "zsh",
-  
+
   /* Misc */
   "workbench.startupEditor": "none",
   "workbench.tips.enabled": false,
@@ -85,9 +86,9 @@
     "**/dist": true,
     "**/target": true
   },
-  
+
   "files.eol": "\n",
-  
+
   "[python]": {
     "editor.tabSize": 4,
     "editor.insertSpaces": true,
@@ -96,7 +97,7 @@
   },
   "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
   "python.analysis.typeCheckingMode": "basic",
-  
+
   "[javascript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
