@@ -7,6 +7,17 @@ import './App.css'
 function App() {
   const [count, setCount] = useState(0)
 
+  async function checkApi() {
+    try {
+      const res = await fetch('http://localhost:8000/api/health')
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      const data = await res.json()
+      console.log('API /api/health:', data)
+    } catch (err) {
+      console.error('API request failed:', err)
+    }
+  }
+
   return (
     <>
       <section id="center">
@@ -27,6 +38,9 @@ function App() {
           onClick={() => setCount((count) => count + 1)}
         >
           Count is {count}
+        </button>
+        <button type="button" className="counter" onClick={checkApi}>
+          Call /api/health
         </button>
       </section>
 
