@@ -1,7 +1,12 @@
 # Opencode Sandbox
 
 ## Overview
-This repository is currently a minimal starter setup.
+A hands-on sandbox for learning production AI engineering. It pairs a small FastAPI backend (`server/`) with a React + TypeScript frontend (`web/`) and grows alongside the workshop plan in [`docs/outline.md`](docs/outline.md): from a basic `/api/chat` flow to structured outputs, evals in CI, model routing, observability, and guardrails.
+
+## Documentation
+- [`docs/`](docs/): all project documentation lives here.
+- [`docs/about.md`](docs/about.md): what this workshop is about and what you'll learn.
+- [`docs/outline.md`](docs/outline.md): hands-on learning plan and next steps, mapped to the goals in `about.md`.
 
 ## What's included
 - `.vscode/settings.json`: basic VS Code settings for Python and React/JS/TS (format on save, Prettier/Black defaults, ESLint validation).
@@ -25,7 +30,7 @@ Notes:
 - Config changes reload live in OpenCode; if needed use `/reload` (TUI) or `opencode service restart`.
 
 ## Development
-- No build/run steps defined yet. Add instructions here as the project grows (e.g., Python env setup, Node/React commands).
+- [`docs/outline.md`](docs/outline.md)
 
 ## License
 Add a license file if/when needed.
